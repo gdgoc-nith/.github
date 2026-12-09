@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a Question / General Discussion
+    url: https://github.com/orgs/gdgoc-nith/discussions
+    about: Please ask general questions and share ideas in GitHub Discussions.
+  - name: Report a Security Vulnerability
+    url: https://github.com/gdgoc-nith/.github/blob/main/SECURITY.md
+    about: Do not report security issues publicly; follow our Security Policy.

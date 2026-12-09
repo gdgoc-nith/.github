@@ -1,0 +1,27 @@
+name: Task / Chore
+description: Track documentation, refactoring, setup, or maintenance work
+title: "[Task]: "
+labels: ["help wanted"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Task Description
+      description: Describe what needs to be done and why.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Checklist of what must be true for this task to be considered complete.
+      placeholder: |
+        - [ ] Item 1
+        - [ ] Item 2
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes / References
+      description: Any helpful links or context for contributors.
