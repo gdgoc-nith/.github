@@ -49,4 +49,4 @@ Common types: `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`, `ci`.
 
 ## Code of Conduct
 
-All contributors are expected to follow our [Code of Conduct](CODE_OF_CONDUCT.md). Questions or concerns? Reach out at **gdgocnith@gmail.com**.
+All contributors are expected to follow our [Code of Conduct](CODE_OF_CONDUCT.md). Questions or concerns? Reach out at **gdg@nith.ac.in**.

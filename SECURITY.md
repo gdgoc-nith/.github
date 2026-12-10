@@ -8,7 +8,7 @@ Security updates are applied to the default branch (`main`) and the latest activ
 
 Please **do not** report security vulnerabilities through public GitHub issues, discussions, or pull requests.
 
-Instead, send an email to **gdgocnith@gmail.com** with:
+Instead, send an email to **gdg@nith.ac.in** with:
 
 - The repository name and affected component/URL
 - A clear description of the vulnerability and potential impact
